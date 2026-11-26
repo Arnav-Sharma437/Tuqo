@@ -85,9 +85,21 @@ export function Footer() {
           <p>
             Copyright &copy; {new Date().getFullYear()} Tuqo Tools. All Rights Reserved.
           </p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center sm:justify-end gap-3 sm:gap-4">
             <span className="text-gray-400 font-semibold tracking-wide">
               {APP_CONFIG.business.name}
+            </span>
+            <span className="text-white/20 hidden sm:inline">•</span>
+            <span className="text-gray-400">
+              Developed by{" "}
+              <a
+                href="https://www.arnavtrinity.si/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-gray-300 font-medium hover:text-[#d31820] transition-colors underline underline-offset-4"
+              >
+                Arnav Trinity
+              </a>
             </span>
           </div>
         </div>
