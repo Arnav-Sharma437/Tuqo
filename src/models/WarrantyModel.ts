@@ -31,7 +31,7 @@ const WarrantyModelSchema = new Schema<IWarrantyModel>(
     },
     warrantyMonths: {
       type: Number,
-      default: 6,
+      default: 12,
     },
     order: {
       type: Number,

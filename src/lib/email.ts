@@ -70,7 +70,7 @@ export async function sendWarrantyNotification(warranty: {
             : `<div style="color: #059669; font-size: 11px; margin-top: 4px;">✓ Covered under Purchase Invoice</div>`
         }
         <div style="color: #059669; font-size: 12px; font-weight: bold; margin-top: 4px;">
-          🛡️ ${p.warrantyMonths || 6} Months Official Manufacturer Warranty
+          🛡️ ${p.warrantyMonths || 12} Months Official Manufacturer Warranty
         </div>
       </div>
     `
@@ -174,7 +174,7 @@ export async function sendWarrantyNotification(warranty: {
             <tr>
               <td style="padding: 6px 0; color: #6b7280;">Warranty Expiry:</td>
               <td style="padding: 6px 0; font-weight: bold; color: #059669;">
-                ${warranty.warrantyExpiryDate || "6 Months from Purchase"}
+                ${warranty.warrantyExpiryDate || "1 Year from Purchase"}
               </td>
             </tr>
           </table>

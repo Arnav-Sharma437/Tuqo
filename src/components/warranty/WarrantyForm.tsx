@@ -404,7 +404,7 @@ export function WarrantyForm() {
       model: COMMON_MODELS[0],
       serialNumber: "",
       productName: "",
-      warrantyMonths: 6,
+      warrantyMonths: 12,
     },
   ]);
 
@@ -467,7 +467,7 @@ export function WarrantyForm() {
           model: urlModel || (availableModels[0] || COMMON_MODELS[0]),
           serialNumber: urlSerial || "",
           productName: "",
-          warrantyMonths: 6,
+          warrantyMonths: 12,
         },
       ]);
     }
@@ -481,7 +481,7 @@ export function WarrantyForm() {
         model: availableModels[0] || COMMON_MODELS[0],
         serialNumber: "",
         productName: "",
-        warrantyMonths: 6,
+        warrantyMonths: 12,
       },
     ]);
   };
@@ -589,7 +589,7 @@ export function WarrantyForm() {
               ? p.productName.trim()
               : p.model,
           serialNumber: (p.serialNumber || "").trim().toUpperCase(),
-          warrantyMonths: 6,
+          warrantyMonths: 12,
         })),
         purchaseDate,
         source,
@@ -733,7 +733,7 @@ export function WarrantyForm() {
                     STATUS: ACTIVE
                   </span>
                   <h4 className="text-lg font-black text-gray-900">
-                    TUQO 6-Month Official Warranty
+                    TUQO 1-Year Official Warranty
                   </h4>
                 </div>
                 <span className="rounded-full bg-emerald-600 px-3 py-1 text-xs font-black text-white">
@@ -756,7 +756,7 @@ export function WarrantyForm() {
                 </div>
                 <div>
                   <span className="text-gray-400 block">Valid Until:</span>
-                  <span className="font-bold text-emerald-800">{checkResult.warrantyExpiryDate || "6 Months from Purchase"}</span>
+                  <span className="font-bold text-emerald-800">{checkResult.warrantyExpiryDate || "1 Year from Purchase"}</span>
                 </div>
                 {checkResult.dealerName && (
                   <div className="col-span-2">
@@ -774,7 +774,7 @@ export function WarrantyForm() {
                   {checkResult.products?.map((p: any, idx: number) => (
                     <div key={idx} className="flex items-center justify-between rounded-xl bg-white p-2.5 border border-emerald-200 text-xs">
                       <span className="font-bold text-gray-900">{p.model}</span>
-                      <span className="text-emerald-700 font-semibold text-[11px]">6 Months Warranty</span>
+                      <span className="text-emerald-700 font-semibold text-[11px]">1 Year Warranty</span>
                     </div>
                   ))}
                 </div>
@@ -784,7 +784,7 @@ export function WarrantyForm() {
               <div className="pt-3 border-t border-emerald-500/20 flex flex-col sm:flex-row items-center justify-between gap-3">
                 <span className="text-[11px] text-emerald-800 font-bold flex items-center gap-1.5">
                   <span>🛡️</span>
-                  <span>Official TUQO 6-Month Manufacturer Warranty Card</span>
+                  <span>Official TUQO 1-Year Manufacturer Warranty Card</span>
                 </span>
                 <button
                   type="button"
@@ -990,7 +990,7 @@ export function WarrantyForm() {
                   Equipment to Register
                 </h3>
                 <p className="mt-1 text-xs text-gray-500">
-                  Select your TUQO equipment model. All eligible models receive 6 months official warranty coverage.
+                  Select your TUQO equipment model. All eligible models receive 1 year official warranty coverage.
                 </p>
               </div>
 
@@ -1052,7 +1052,7 @@ export function WarrantyForm() {
 
                     <div className="flex items-center gap-2 pt-1 text-[11px] text-emerald-700 font-semibold">
                       <span>🛡️</span>
-                      <span>Eligible for 6 Months Official Manufacturer Warranty</span>
+                      <span>Eligible for 1 Year Official Manufacturer Warranty</span>
                     </div>
                   </div>
                 ))}
@@ -1096,7 +1096,7 @@ export function WarrantyForm() {
                   Invoice & Dealer Details
                 </h3>
                 <p className="mt-1 text-xs text-gray-500">
-                  Uploading your purchase invoice is mandatory to validate your 6-month warranty claim.
+                  Uploading your purchase invoice is mandatory to validate your 1-year warranty claim.
                 </p>
               </div>
 
@@ -1223,7 +1223,7 @@ export function WarrantyForm() {
                   Quick Review
                 </h3>
                 <p className="mt-1 text-xs text-gray-500">
-                  Please review your details before activating your 6-month official warranty.
+                  Please review your details before activating your 1-year official warranty.
                 </p>
               </div>
 
@@ -1288,7 +1288,7 @@ export function WarrantyForm() {
                             <div className="text-gray-400 text-[11px]">Custom Equipment</div>
                           )}
                         </div>
-                        <span className="text-emerald-700 font-bold text-[11px]">6 Months Warranty</span>
+                        <span className="text-emerald-700 font-bold text-[11px]">1 Year Warranty</span>
                       </div>
                     ))}
                   </div>
@@ -1314,7 +1314,7 @@ export function WarrantyForm() {
                     </div>
                     <div>
                       <span className="text-gray-400 block">Warranty Period:</span>
-                      <span className="font-bold text-emerald-700">6 Months Official Coverage</span>
+                      <span className="font-bold text-emerald-700">1 Year Official Coverage</span>
                     </div>
                     {dealerName && (
                       <div className="col-span-2">
@@ -1355,7 +1355,7 @@ export function WarrantyForm() {
                   onClick={handleActivateWarranty}
                   className="flex-1 flex items-center justify-center gap-2 rounded-xl bg-[#e21b23] py-4 text-xs sm:text-sm font-black uppercase tracking-wider text-white shadow-xl shadow-red-900/30 transition-all hover:bg-[#b8141a] disabled:opacity-50"
                 >
-                  <span>{submitting ? "Activating Warranty..." : "Activate 6-Month Warranty Now"}</span>
+                  <span>{submitting ? "Activating Warranty..." : "Activate 1-Year Warranty Now"}</span>
                   <ArrowRightIcon className="h-4 w-4" />
                 </button>
               </div>
@@ -1377,7 +1377,7 @@ export function WarrantyForm() {
                   Digital Warranty Card
                 </h3>
                 <p className="mt-1 text-xs text-gray-500">
-                  Your official 6-month TUQO manufacturer warranty is now live in our system.
+                  Your official 1-year TUQO manufacturer warranty is now live in our system.
                 </p>
               </div>
 
@@ -1392,7 +1392,7 @@ export function WarrantyForm() {
                       STATUS: ACTIVE
                     </span>
                     <h4 className="text-xl sm:text-2xl font-black text-gray-900 mt-0.5">
-                      TUQO 6-Month Official Warranty
+                      TUQO 1-Year Official Warranty
                     </h4>
                   </div>
                   <span className="rounded-full bg-emerald-600 px-3.5 py-1 text-xs font-black text-white shadow-sm flex items-center gap-1">
@@ -1418,7 +1418,7 @@ export function WarrantyForm() {
                   <div>
                     <span className="text-gray-500 block uppercase font-semibold text-[10px] tracking-wider">Valid Until:</span>
                     <span className="font-bold text-emerald-800 text-sm">
-                      {registeredData.warrantyExpiryDate || "6 Months from Purchase"}
+                      {registeredData.warrantyExpiryDate || "1 Year from Purchase"}
                     </span>
                   </div>
                   <div className="sm:col-span-2">
@@ -1446,7 +1446,7 @@ export function WarrantyForm() {
                           )}
                         </div>
                         <span className="text-emerald-700 font-bold text-xs whitespace-nowrap">
-                          6 Months Warranty
+                          1 Year Warranty
                         </span>
                       </div>
                     ))}
@@ -1478,7 +1478,7 @@ export function WarrantyForm() {
                         model: availableModels[0] || COMMON_MODELS[0],
                         serialNumber: "",
                         productName: "",
-                        warrantyMonths: 6,
+                        warrantyMonths: 12,
                       },
                     ]);
                     setRegisteredData(null);

@@ -48,7 +48,7 @@ export function WarrantyModelManager({ models, onRefresh }: WarrantyModelManager
   const [name, setName] = useState("");
   const [code, setCode] = useState("");
   const [category, setCategory] = useState("Power Tools");
-  const [warrantyMonths, setWarrantyMonths] = useState(6);
+  const [warrantyMonths, setWarrantyMonths] = useState(12);
   const [order, setOrder] = useState(0);
   const [active, setActive] = useState(true);
 
@@ -57,7 +57,7 @@ export function WarrantyModelManager({ models, onRefresh }: WarrantyModelManager
     setName("");
     setCode("");
     setCategory("Power Tools");
-    setWarrantyMonths(6);
+    setWarrantyMonths(12);
     setOrder(models.length + 1);
     setActive(true);
     setStatusMsg(null);
@@ -69,7 +69,7 @@ export function WarrantyModelManager({ models, onRefresh }: WarrantyModelManager
     setName(item.name);
     setCode(item.code || "");
     setCategory(item.category || "Power Tools");
-    setWarrantyMonths(item.warrantyMonths || 6);
+    setWarrantyMonths(item.warrantyMonths || 12);
     setOrder(item.order || 0);
     setActive(item.active);
     setStatusMsg(null);
@@ -428,7 +428,7 @@ export function WarrantyModelManager({ models, onRefresh }: WarrantyModelManager
                       </span>
                     </td>
                     <td className="px-4 py-3.5 font-semibold text-emerald-400">
-                      {item.warrantyMonths || 6} Months
+                      {item.warrantyMonths || 12} Months
                     </td>
                     <td className="px-4 py-3.5 text-center">
                       <button

@@ -477,7 +477,7 @@ export const ALL_PRODUCTS: Product[] = [
       { label: "Max Water Temp", value: "60°C (140°F)" },
       { label: "Connector", value: "1/4 Inch Quick Release Brass" },
       { label: "Body Material", value: "Forged Brass + HDPE Bottle" },
-      { label: "Warranty", value: "6 Months Commercial Warranty" },
+      { label: "Warranty", value: "1 Year Commercial Warranty" },
     ],
     applications: [
       "Automotive Touchless Pre-Wash Foaming",

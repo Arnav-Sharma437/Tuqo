@@ -18,7 +18,7 @@ export async function GET() {
         name: m.name,
         code: m.code || "",
         category: m.category || "General",
-        warrantyMonths: m.warrantyMonths || 6,
+        warrantyMonths: m.warrantyMonths || 12,
       })),
     });
   } catch (error: unknown) {

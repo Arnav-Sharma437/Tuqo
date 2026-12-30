@@ -485,9 +485,9 @@ export function WarrantyManager({ warranties, onRefresh }: WarrantyManagerProps)
                       {/* Validity */}
                       <td className="px-4 py-3 whitespace-nowrap">
                         <div className="font-mono text-[11px] text-white">
-                          {item.warrantyExpiryDate || "6 Months"}
+                          {item.warrantyExpiryDate || "1 Year"}
                         </div>
-                        <div className="text-[10px] text-gray-500">Standard 6-Month Guarantee</div>
+                        <div className="text-[10px] text-gray-500">Standard 1-Year Guarantee</div>
                       </td>
 
                       {/* Invoice Link */}
@@ -875,7 +875,7 @@ export function WarrantyManager({ warranties, onRefresh }: WarrantyManagerProps)
                       </div>
                       <div className="text-right">
                         <span className="rounded-lg bg-emerald-500/10 border border-emerald-500/30 px-2 py-1 text-[10px] font-bold text-emerald-400">
-                          {p.warrantyMonths || 6} Mos Warranty
+                          {p.warrantyMonths || 12} Mos Warranty
                         </span>
                       </div>
                     </div>
@@ -904,7 +904,7 @@ export function WarrantyManager({ warranties, onRefresh }: WarrantyManagerProps)
                   <div>
                     <span className="text-gray-500 block">Warranty Valid Until:</span>
                     <span className="font-mono text-emerald-400 font-bold">
-                      {selectedWarranty.warrantyExpiryDate || "6 Months from purchase"}
+                      {selectedWarranty.warrantyExpiryDate || "1 Year from purchase"}
                     </span>
                   </div>
                 </div>

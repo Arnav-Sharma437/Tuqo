@@ -65,11 +65,11 @@ export async function POST(req: Request) {
     const randomHex = Math.random().toString(36).substring(2, 6).toUpperCase();
     const registrationId = `TUQO-WR-${year}-${randomHex}`;
 
-    // Calculate expiry date (6 months from purchase date)
+    // Calculate expiry date (1 year / 12 months from purchase date)
     let warrantyExpiryDate = "";
     try {
       const pDate = new Date(data.purchaseDate || Date.now());
-      pDate.setMonth(pDate.getMonth() + 6);
+      pDate.setMonth(pDate.getMonth() + 12);
       warrantyExpiryDate = pDate.toISOString().split("T")[0];
     } catch {
       warrantyExpiryDate = "";
@@ -88,7 +88,7 @@ export async function POST(req: Request) {
         model: p.model?.trim() || "TUQO Equipment",
         serialNumber: (p.serialNumber || "").trim().toUpperCase(),
         productName: p.productName?.trim() || "",
-        warrantyMonths: p.warrantyMonths || 6,
+        warrantyMonths: p.warrantyMonths || 12,
       })),
       purchaseDate: data.purchaseDate || new Date().toISOString().split("T")[0],
       source: data.source || "Authorized Dealer",

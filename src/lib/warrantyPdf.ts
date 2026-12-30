@@ -172,7 +172,7 @@ export async function generateWarrantyCertificatePdf(
     color: white,
   });
 
-  page.drawText("STATUS: 6-MONTH WARRANTY", {
+  page.drawText("STATUS: 1-YEAR WARRANTY", {
     x: badgeX - 70,
     y: badgeY + 16,
     size: 7.5,
@@ -299,7 +299,7 @@ export async function generateWarrantyCertificatePdf(
   curY -= 32;
   // Valid Until
   page.drawText("WARRANTY VALID UNTIL:", { x: 310, y: curY, size: 7.5, font: helveticaBold, color: textGray });
-  const expiryText = data.warrantyExpiryDate || "6 Months from Purchase Date";
+  const expiryText = data.warrantyExpiryDate || "1 Year from Purchase Date";
   page.drawText(expiryText, {
     x: 310,
     y: curY - 13,
@@ -354,7 +354,7 @@ export async function generateWarrantyCertificatePdf(
   });
 
   let equipY = equipHeaderY - 12;
-  const productList = data.products && data.products.length > 0 ? data.products : [{ model: "TUQO Industrial Equipment", warrantyMonths: 6 }];
+  const productList = data.products && data.products.length > 0 ? data.products : [{ model: "TUQO Industrial Equipment", warrantyMonths: 12 }];
 
   // Draw product boxes (up to 4 products)
   for (let i = 0; i < Math.min(productList.length, 4); i++) {
@@ -412,7 +412,7 @@ export async function generateWarrantyCertificatePdf(
     });
 
     // Right side warranty duration pill
-    const months = p.warrantyMonths || 6;
+    const months = p.warrantyMonths || 12;
     const durBadgeWidth = 96;
     page.drawRectangle({
       x: width - 48 - durBadgeWidth - 8,
@@ -506,7 +506,7 @@ export async function generateWarrantyCertificatePdf(
   });
 
   const terms = [
-    "1. This warranty is valid for 6 months starting from the verified purchase date on your dealer invoice.",
+    "1. This warranty is valid for 1 year (12 months) starting from the verified purchase date on your dealer invoice.",
     "2. Warranty covers manufacturing defects, motor armature/stator failure.",
     "3. Excludes normal wear & tear of consumable accessories (hoses, carbon brushes, spray nozzles, O-rings, power cords).",
     "4. For claims, present this digital warranty card copy alongside your dealer tax invoice to our authorized service network.",

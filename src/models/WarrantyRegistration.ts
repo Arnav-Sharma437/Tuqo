@@ -34,7 +34,7 @@ const WarrantyProductSchema = new Schema<IWarrantyProduct>(
     model: { type: String, required: true },
     serialNumber: { type: String, default: "" },
     productName: { type: String, default: "" },
-    warrantyMonths: { type: Number, default: 6 },
+    warrantyMonths: { type: Number, default: 12 },
   },
   { _id: false }
 );

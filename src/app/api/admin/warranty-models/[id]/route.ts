@@ -24,7 +24,7 @@ export async function PUT(
     if (data.name !== undefined) updatePayload.name = data.name.trim();
     if (data.code !== undefined) updatePayload.code = data.code.trim();
     if (data.category !== undefined) updatePayload.category = data.category.trim();
-    if (data.warrantyMonths !== undefined) updatePayload.warrantyMonths = Number(data.warrantyMonths) || 6;
+    if (data.warrantyMonths !== undefined) updatePayload.warrantyMonths = Number(data.warrantyMonths) || 12;
     if (data.order !== undefined) updatePayload.order = Number(data.order) || 0;
     if (data.active !== undefined) updatePayload.active = Boolean(data.active);
 
